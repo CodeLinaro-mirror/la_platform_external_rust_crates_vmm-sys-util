@@ -1,0 +1,19 @@
+name: "vmm-sys-util"
+description: "A system utility set"
+third_party {
+  identifier {
+    type: "crates.io"
+    value: "https://crates.io/crates/vmm-sys-util"
+  }
+  identifier {
+    type: "Archive"
+    value: "https://static.crates.io/crates/vmm-sys-util/vmm-sys-util-0.11.1.crate"
+  }
+  version: "0.11.1"
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2023
+    month: 8
+    day: 23
+  }
+}
